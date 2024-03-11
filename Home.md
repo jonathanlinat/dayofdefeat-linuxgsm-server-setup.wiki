@@ -1,1 +1,44 @@
-Welcome to the day-of-defeat-linuxgsm-server-setup wiki!
+# Day of Defeat: Set up a server with LinuxGSM
+
+Welcome to your ultimate resource for setting up and enhancing a Day of Defeat server using LinuxGSM on a Linux-based system.
+
+This wiki is meticulously crafted to guide both novice and experienced server administrators through the process of launching, configuring, and optimizing a Day of Defeat server.
+
+The aim is to provide a comprehensive, easy-to-follow roadmap to ensure your server is not only up and running smoothly but also offers an enhanced gaming experience through optional legacy and performance upgrades.
+
+## What You'll Find Here
+
+The wiki is divided into two main sections, each designed to guide you through different phases of server setup and enhancement:
+
+### 1. Basic Setup
+
+In the **Basic Setup** section, we delve into the initial steps required to launch your Day of Defeat server. This includes:
+
+- Establishing a secure connection to your VPS
+- Updating system packages to ensure everything is current
+- Installing all necessary dependencies for LinuxGSM
+- Creating a secure user environment to run your server under
+- Downloading and initializing LinuxGSM for Day of Defeat
+- Starting your server and making it accessible for players
+
+This section is perfect for getting your server off the ground, ensuring it's running on a stable and secure foundation.
+
+### 2. Enhancements
+
+The **Enhancements** section is focused on taking your server to the next level. It covers:
+
+- Instructions for reverting to the legacy version of Day of Defeat, enabling compatibility with ReHLDS and Metamod-r
+- Detailed steps for installing ReHLDS to improve server security and performance
+- Guidance on installing Metamod-r, a plugin loader that allows for advanced server customization and functionality
+
+These enhancements are optional but highly recommended for server administrators looking to optimize their server's performance and security.
+
+## Why Set Up Your Own Server?
+
+Setting up your Day of Defeat server provides you with the flexibility to customize game settings, control who joins your games, and create a personalized community for players. Whether you're looking to host competitive matches, casual games, or something uniquely your own, this guide will help you every step of the way.
+
+## Getting Started
+
+Before diving into the setup process, ensure you have access to a Linux-based Virtual Private Server (VPS) or a dedicated server with Linux installed. This will serve as the foundation for your Day of Defeat server. From there, follow the sections in order, starting with **Basic Setup** to get your server running, and then moving on to **Enhancements** if you're interested in the optional upgrades.
+
+Thank you for choosing this guide to embark on your journey of creating a Day of Defeat server. Whether you're setting up a server for the first time or looking to enhance an existing one, we're here to help you through the process. Let's get started and bring your server to life!
