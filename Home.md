@@ -2,7 +2,7 @@ Welcome to your ultimate resource for setting up and enhancing a Day of Defeat s
 
 This wiki is meticulously crafted to guide both novice and experienced server administrators through the process of launching, configuring, and optimizing a Day of Defeat server.
 
-The aim is to provide a comprehensive, easy-to-follow roadmap to ensure your server is not only up and running smoothly but also offers an enhanced gaming experience through optional legacy and performance upgrades.
+The aim is to provide a comprehensive, easy-to-follow roadmap to ensure your server is not only up and running smoothly but also offers an enhanced gaming experience through optional legacy and performance upgrades, including advanced customization options.
 
 ## What You'll Find Here
 
@@ -25,11 +25,12 @@ This section is perfect for getting your server off the ground, ensuring it's ru
 
 The **Enhancements** section is focused on taking your server to the next level. It covers:
 
-- Instructions for reverting to the legacy version of Day of Defeat, enabling compatibility with ReHLDS and Metamod-r
+- Instructions for reverting to the legacy version of Day of Defeat, enabling compatibility with ReHLDS, Metamod-r, and AMX Mod X
 - Detailed steps for installing ReHLDS to improve server security and performance
 - Guidance on installing Metamod-r, a plugin loader that allows for advanced server customization and functionality
+- Steps to install AMX Mod X for even greater control and customization through plugins and scripting
 
-These enhancements are optional but highly recommended for server administrators looking to optimize their server's performance and security.
+These enhancements are optional but highly recommended for server administrators looking to maximize their server's performance, security, and customization capabilities.
 
 ## Why Set Up Your Own Server?
 
