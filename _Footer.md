@@ -1,1 +1,1 @@
-**Day of Defeat: Set up a server with LinuxGSM** and all its infrastructure is [CC0 1.0 Universal licensed](LICENSE).
+**Day of Defeat: Set up a server with LinuxGSM** and all its content is [CC0 1.0 Universal licensed](LICENSE).
