@@ -1,5 +1,3 @@
-# Day of Defeat: Set up a server with LinuxGSM
-
 Welcome to your ultimate resource for setting up and enhancing a Day of Defeat server using LinuxGSM on a Linux-based system.
 
 This wiki is meticulously crafted to guide both novice and experienced server administrators through the process of launching, configuring, and optimizing a Day of Defeat server.
