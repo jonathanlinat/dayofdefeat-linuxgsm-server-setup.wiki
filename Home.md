@@ -4,6 +4,12 @@ This wiki is meticulously crafted to guide both novice and experienced server ad
 
 The aim is to provide a comprehensive, easy-to-follow roadmap to ensure your server is not only up and running smoothly but also offers an enhanced gaming experience through optional legacy and performance upgrades, including advanced customization options.
 
+| 💬 Join an Active Community |
+| --------------------------- |
+| [![](https://dcbadge.vercel.app/api/server/dodcommunity?style=plastic)](https://discord.gg/dodcommunity) |
+
+---
+
 ## What You'll Find Here
 
 The wiki is divided into two main sections, each designed to guide you through different phases of server setup and enhancement:
