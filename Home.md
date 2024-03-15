@@ -1,6 +1,6 @@
-Welcome to your ultimate resource for setting up and enhancing a **Day of Defeat** server using `LinuxGSM` on a `Linux`-based system.
+Welcome to your ultimate resource for setting up and enhancing a **Day of Defeat** (`1.3`) server using `LinuxGSM` on a `Linux`-based system.
 
-This wiki is meticulously crafted to guide both novice and experienced server administrators through the process of launching, configuring, and optimizing a **Day of Defeat** server.
+This wiki is meticulously crafted to guide novice and experienced server administrators through launching, configuring, and optimizing a **Day of Defeat** server.
 
 The aim is to provide a comprehensive, easy-to-follow roadmap to ensure your server is not only up and running smoothly but also offers an enhanced gaming experience through optional legacy and performance upgrades, including advanced customization options.
 
