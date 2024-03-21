@@ -25,8 +25,6 @@ In the [Basic Setup](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/1.-
 - Downloading and initializing `LinuxGSM` for **Day of Defeat**
 - Starting your server and making it accessible for players
 
-This section is perfect for getting your server off the ground, ensuring it's running on a stable and secure foundation.
-
 ### 2. Enhancements
 
 The [Enhancements](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/2.-Enhancements) section is focused on taking your server to the next level. It covers:
@@ -37,6 +35,10 @@ The [Enhancements](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/2.-En
 - Steps to install `AMX Mod X` for even greater control and customization through plugins and scripting
 
 These enhancements are optional but highly recommended for server administrators looking to maximize their server's performance, security, and customization capabilities.
+
+### 3. Troubleshooting
+
+The [Troubleshooting](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/3.-Troubleshooting) section is your go-to resource for resolving common issues and challenges that may arise during the setup and operation of your server.
 
 ## Why Set Up Your Own Server?
 
