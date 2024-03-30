@@ -12,13 +12,12 @@ The aim is to provide a comprehensive, easy-to-follow roadmap to ensure your ser
 
 ## What You'll Find Here
 
-The wiki is divided into two main sections, each designed to guide you through different phases of server setup and enhancement:
+The wiki is divided into several main sections, each designed to guide you through different phases of server setup and enhancement:
 
 ### 1. Basic Setup
 
 In the [Basic Setup](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/1.-Basic-setup) section, we delve into the initial steps required to launch your **Day of Defeat** server. This includes:
 
-- Establishing a secure connection to your `VPS`
 - Updating system packages to ensure everything is current
 - Installing all necessary dependencies for `LinuxGSM`
 - Creating a secure user environment to run your server under
@@ -34,7 +33,12 @@ The [Modules and Plugins](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wik
 - Guidance on installing `Metamod-r`, a plugin loader that allows for advanced server customization and functionality
 - Steps to install `AMX Mod X` for even greater control and customization through plugins and scripting
 
-These enhancements are optional but highly recommended for server administrators looking to maximize their server's performance, security, and customization capabilities.
+### 3. Enhancements
+
+The [Enhancements](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/3.-Enhancements) section elevates your server's functionality with advanced features and tools. It covers:
+
+- Detailed guides for enabling automatic game server reboot and efficient server management with `systemd` and `crontab`
+- Setting up `FastDL` with `nginx` for quicker content downloads, enhancing player experience
 
 ### 4. Troubleshooting
 
@@ -42,6 +46,6 @@ The [Troubleshooting](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/4.
 
 ## Getting Started
 
-Before diving into the setup process, ensure you can access a `Linux`-based Virtual Private Server (`VPS`) or a dedicated server with `Linux` installed. This will be the foundation for your **Day of Defeat** server. From there, follow the sections in order, starting with [Basic Setup](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/1.-Basic-setup) to get your server running, and then moving on to [Modules and Plugins](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/2.-Modules-and-Plugins) if you're interested in the optional gaming upgrades.
+Before diving into the setup process, ensure you can access a `Linux`-based Virtual Private Server (`VPS`) or a dedicated server with `Linux` installed. This will be the foundation for your **Day of Defeat** server. From there, follow the sections in order, starting with [Basic Setup](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/1.-Basic-setup) to get your server running, and then moving on to [Modules and Plugins](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/2.-Modules-and-Plugins) and [Enhancements](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/3.-Enhancements) if you're interested in upgrading your server further.
 
 Thank you for choosing this guide to embark on your journey of creating a **Day of Defeat** server. Whether you're setting up a server for the first time or looking to enhance an existing one, we're here to help you through the process. Let's get started and bring your server to life!
