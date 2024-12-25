@@ -28,9 +28,9 @@ In the [Basic Setup](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/1.-
 
 The [Modules and Plugins](/jonathanlinat/day-of-defeat-linuxgsm-server-setup/wiki/2.-Modules-and-Plugins) section is focused on taking your server to the next level. It covers:
 
-- Instructions for reverting to the legacy version of **Day of Defeat**, enabling compatibility with `ReHLDS`, `Metamod-r`, and `AMX Mod X`
+- Instructions for reverting to the legacy version of **Day of Defeat**, enabling compatibility with `ReHLDS`, `Metamod-R`, and `AMX Mod X`
 - Detailed steps for installing `ReHLDS` to improve server security and performance
-- Guidance on installing `Metamod-r`, a plugin loader that allows for advanced server customization and functionality
+- Guidance on installing `Metamod-R`, a plugin loader that allows for advanced server customization and functionality
 - Steps to install `AMX Mod X` for even greater control and customization through plugins and scripting
 
 ### 3. Enhancements
