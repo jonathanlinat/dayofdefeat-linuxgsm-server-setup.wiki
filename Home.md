@@ -6,7 +6,7 @@ The aim is to provide a comprehensive, easy-to-follow roadmap to ensure your ser
 
 | 💬 Do You Need Support? |
 | ----------------------- |
-| [![](https://dcbadge.vercel.app/api/server/dodcommunity?style=plastic)](https://discord.gg/dodcommunity) |
+| [![](https://dcbadge.limes.pink/api/server/dodcommunity?style=plastic)](https://discord.gg/dodcommunity) |
 
 ---
 
